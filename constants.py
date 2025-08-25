@@ -1,0 +1,25 @@
+import pygame
+
+CELL_SIZE = 20               
+MAZE_COLUMNS = 20            
+MAZE_ROWS = 20               
+NUMBER_OF_MAZES = 3         
+SEPARATOR_WIDTH = 10         
+
+MAZE_WIDTH = MAZE_COLUMNS * CELL_SIZE
+MAZE_HEIGHT = MAZE_ROWS * CELL_SIZE
+SCREEN_WIDTH = NUMBER_OF_MAZES * MAZE_WIDTH + (NUMBER_OF_MAZES - 1) * SEPARATOR_WIDTH
+SCREEN_HEIGHT = MAZE_HEIGHT
+
+
+FPS = 60
+
+COLOR_WHITE = (255, 255, 255)    
+COLOR_BLACK = (0, 0, 0)          
+COLOR_GREEN = (0, 255, 0)        
+COLOR_RED = (255, 0, 0)          
+COLOR_GRAY = (100, 100, 100)     
+COLOR_BLUE = (0, 0, 255)         
+COLOR_YELLOW = (255, 255, 0)     
+COLOR_PURPLE = (128, 0, 128)     
+COLOR_ORANGE = (255, 165, 0)     
